@@ -278,12 +278,12 @@ My goal is to grow into an engineer who can understand a problem from multiple p
 # 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Blessy622&show_icons=true&theme=transparent&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blessy622&layout=compact&theme=transparent&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Blessy-kaki&show_icons=true&theme=transparent&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blessy-kaki&layout=compact&theme=transparent&hide_border=true" height="170"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Blessy622&theme=transparent&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Blessy-kaki&theme=transparent&hide_border=true" />
 </p>
 
 ---
@@ -292,10 +292,10 @@ My goal is to grow into an engineer who can understand a problem from multiple p
 
 <p align="left">
   <a href="https://www.linkedin.com/in/blessy-kaki-372a06333/">
-    <img src="https://img.shields.io/badge/LinkedIn-blessy%20Guntupalli-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Blessy%20Kaki-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Blessy-kaki">
-    <img src="https://img.shields.io/badge/GitHub-blessy622-181717?style=flat&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Blessy--kaki-181717?style=flat&logo=github&logoColor=white"/>
   </a>
   <a href="mailto:blessykaki@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white"/>
