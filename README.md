@@ -103,7 +103,7 @@ These projects represent my structured practice with **model building, preproces
 
 ---
 
-# ⭐ Featured Projects
+# ⭐ Projects
 
 
 
