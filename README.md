@@ -104,7 +104,8 @@ These projects represent my structured practice with **model building, preproces
 ---
 
 # ⭐ Projects
-
+### Customer Churn Prediction Project 
+"https://github.com/Blessy-kaki/Customer_Churn_Prediction/tree/main"
 
 
 
@@ -291,10 +292,10 @@ My goal is to grow into an engineer who can understand a problem from multiple p
 
 <p align="left">
   <a href="https://www.linkedin.com/in/blessy-kaki-372a06333/">
-    <img src="https://img.shields.io/badge/LinkedIn-Lavanya%20Guntupalli-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-blessy%20Guntupalli-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Blessy-kaki">
-    <img src="https://img.shields.io/badge/GitHub-lavanya622-181717?style=flat&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-blessy622-181717?style=flat&logo=github&logoColor=white"/>
   </a>
   <a href="mailto:blessykaki@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white"/>
